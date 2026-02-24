@@ -1,0 +1,41 @@
+﻿<Window x:Class="stp2_6_1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Комбинаторные алгоритмы" Height="450" Width="650" WindowStartupLocation="CenterScreen">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <StackPanel Grid.Column="0" Margin="15">
+            <Label Content="Тип объектов" FontWeight="Bold"/>
+
+            <GroupBox Header="Формулы" Margin="0,0,0,15">
+                <StackPanel Margin="10">
+                    <RadioButton x:Name="rbPodmnozhestva" Content="Подмножества" IsChecked="True" Margin="0,2"/>
+                    <RadioButton x:Name="rbPerestanovki" Content="Перестановки" Margin="0,2"/>
+                    <RadioButton x:Name="rbSochetaniya" Content="Сочетания" Margin="0,2"/>
+                    <RadioButton x:Name="rbRazmesheniya" Content="Размещения" Margin="0,2"/>
+                    <RadioButton x:Name="rbPerestanovkiPovt" Content="Перестановки с повторениями" Margin="0,2"/>
+                    <RadioButton x:Name="rbSochetaniyaPovt" Content="Сочетания с повторениями" Margin="0,2"/>
+                </StackPanel>
+            </GroupBox>
+
+            <StackPanel Orientation="Horizontal" Margin="0,0,0,20">
+                <Label Content="M:" VerticalAlignment="Center"/>
+                <TextBox x:Name="textM" Width="50" Height="22" VerticalContentAlignment="Center" Margin="0,0,15,0"/>
+
+                <Label Content="N:" VerticalAlignment="Center"/>
+                <TextBox x:Name="textN" Width="50" Height="22" VerticalContentAlignment="Center"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal">
+                <Button Content="Старт" Width="80" Height="30" Click="BtnStart_Click"/>
+                <TextBlock x:Name="textKolichestvo" Text="Количество комбинаций: 0" VerticalAlignment="Center" Margin="15,0,0,0"/>
+            </StackPanel>
+        </StackPanel>
+
+        <ListBox x:Name="listbox1" Grid.Column="1" Margin="15"/>
+    </Grid>
+</Window>
